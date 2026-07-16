@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\Projects\ScheduleJobs\TaskScheduler\TaskScheduler\bin\Release\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2026-01-28T07:22:46.6212008Z||;True|2024-12-12T12:12:07.5213072+05:30||;True|2024-12-12T11:34:54.6484456+05:30||;True|2024-12-01T20:12:41.1995727+05:30||;True|2024-12-01T20:07:19.3456165+05:30||;True|2024-10-16T17:38:17.3352872+05:30||;True|2024-10-16T08:10:53.4626062+05:30||;True|2024-10-14T09:38:29.4450715+05:30||;True|2024-10-14T07:27:20.7613707+05:30||;True|2024-10-09T20:05:59.4932365+05:30||;True|2024-10-09T20:04:13.1532001+05:30||;True|2024-10-09T19:46:46.9881164+05:30||;True|2024-10-09T18:29:45.0920568+05:30||;True|2024-10-08T22:05:01.4228832+05:30||;True|2024-10-08T21:14:58.5995843+05:30||;True|2024-10-08T20:58:05.5417571+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

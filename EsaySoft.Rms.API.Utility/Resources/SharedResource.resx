@@ -1,0 +1,1551 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CreateSuccess" xml:space="preserve">
+    <value>Created successfully.</value>
+  </data>
+  <data name="CreateSuccessFormat" xml:space="preserve">
+    <value>{0} created successfully.</value>
+  </data>
+  <data name="DeleteSuccess" xml:space="preserve">
+    <value>Deleted successfully.</value>
+  </data>
+  <data name="DeleteSuccessFormat" xml:space="preserve">
+    <value>{0} deleted successfully.</value>
+  </data>
+  <data name="OperationFailed" xml:space="preserve">
+    <value>Operation failed. Please try again.</value>
+  </data>
+  <data name="UpdateSuccess" xml:space="preserve">
+    <value>Updated successfully.</value>
+  </data>
+  <data name="UpdateSuccessFormat" xml:space="preserve">
+    <value>{0} updated successfully.</value>
+  </data>
+  <data name="InvalidCredentials" xml:space="preserve">
+    <value>Invalid username or password.</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>Login failed. Please check your credentials.</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Access denied.</value>
+  </data>
+  <data name="InvalidOrExpiredToken" xml:space="preserve">
+    <value>The refresh token is invalid or has expired.</value>
+  </data>
+  <data name="RefreshTokenError" xml:space="preserve">
+    <value>Unable to refresh session. Please sign in again.</value>
+  </data>
+  <data name="AlreadyExistsFormat" xml:space="preserve">
+    <value>{0} already exists.</value>
+  </data>
+  <data name="UploadSuccess" xml:space="preserve">
+    <value>{0} upload successfully.</value>
+  </data>
+  <data name="MeterPrerequisite" xml:space="preserve">
+    <value>{
+  "MeterPrerequisite": [
+    {
+      "Fields": "MSN",
+      "PreCondition": "MSN is not blank and AlphaNumeric. ",
+      "Sample Data": "FIOR031423000003"
+    },
+    {
+      "Fields": "Meter Make",
+      "PreCondition": "Meter Make is not blank &amp; is GENUS.",
+      "Sample Data": "Pietro Fiorentini"
+    },
+    {
+      "Fields": "Accuracy Class",
+      "PreCondition": "Numeric with 2 decimal",
+      "Sample Data": "1"
+    },
+    {
+      "Fields": "Display Digit",
+      "PreCondition": "Required maximum unit that can be measured by the meter",
+      "Sample Data": "999999"
+    },
+    {
+      "Fields": "Protocol",
+      "PreCondition": "Protocol not blank i.e, DLMS / Non-DLMS",
+      "Sample Data": "DLMS"
+    },
+    {
+      "Fields": "Volume( DM³)",
+      "PreCondition": "Required Numeric value",
+      "Sample Data": "1.2"
+    },
+    {
+      "Fields": "Qmin(m³/h)",
+      "PreCondition": "Required Numeric value",
+      "Sample Data": "0.016"
+    },
+    {
+      "Fields": "Qt(m³/h)",
+      "PreCondition": "Required Numeric value",
+      "Sample Data": "0.25"
+    },
+    {
+      "Fields": "Qmax( m³/h)",
+      "PreCondition": "Required Numeric value",
+      "Sample Data": "2.5"
+    },
+    {
+      "Fields": "Pmax(bar)",
+      "PreCondition": "Required Numeric value",
+      "Sample Data": "1.5"
+    },
+    {
+      "Fields": "Communication Type",
+      "PreCondition": "Required Communication Type: GPRS/RF/Nb-IoT/LoRA/Manual",
+      "Sample Data": "GPRS"
+    },
+    {
+      "Fields": "MF",
+      "PreCondition": "Required MF",
+      "Sample Data": "1.15"
+    },
+    {
+      "Fields": "Initial Reading",
+      "PreCondition": "Required Initial Reading",
+      "Sample Data": "0.001"
+    }
+  ]
+}</value>
+  </data>
+  <data name="ConsumerPrerequisite" xml:space="preserve">
+    <value>{
+ "ConsumerPrerequisite": [
+  {
+   "Fields": "Consumer Sequence No",
+   "PreCondition": "Required Consumer Sequence No is not blank and AplhaNumeric.",
+   "Sample Data": 1011
+  },
+  {
+   "Fields": "Legacy Consumer Code",
+   "PreCondition": "Required Legacy Consumer Code is not blank and AplhaNumeric.",
+   "Sample Data": "L1011"
+  },
+  {
+   "Fields": "First Name",
+   "PreCondition": "Required",
+   "Sample Data": "Esyasoft"
+  },
+  {
+   "Fields": "Last Name",
+   "PreCondition": "",
+   "Sample Data": "Holding"
+  },
+  {
+   "Fields": "Salutation",
+   "PreCondition": "Optional, Valid Salutation - Mr/Mrs/Ms",
+   "Sample Data": "Mr"
+  },
+  {
+   "Fields": "Consumer Name",
+   "PreCondition": "",
+   "Sample Data": "Esyasoft Holding"
+  },
+  {
+   "Fields": "Billing Adress Line 1",
+   "PreCondition": "",
+   "Sample Data": "#3"
+  },
+  {
+   "Fields": "Billing Address Line 2",
+   "PreCondition": "",
+   "Sample Data": "3rd Floor"
+  },
+  {
+   "Fields": "Billing Landmark",
+   "PreCondition": "",
+   "Sample Data": "Kormangala"
+  },
+  {
+   "Fields": "Billing PostCode",
+   "PreCondition": "",
+   "Sample Data": 560050
+  },
+  {
+   "Fields": "Billing Town Village",
+   "PreCondition": "",
+   "Sample Data": "bengaluru"
+  },
+  {
+   "Fields": "Billing District",
+   "PreCondition": "",
+   "Sample Data": "Bengaluru Urban"
+  },
+  {
+   "Fields": "Billing State Region",
+   "PreCondition": "",
+   "Sample Data": "Karnataka"
+  },
+  {
+   "Fields": "Billing Country",
+   "PreCondition": "",
+   "Sample Data": "India"
+  },
+  {
+   "Fields": "Billing Address",
+   "PreCondition": "",
+   "Sample Data": "#33rd FloorKormangala560050bengaluruBengaluru UrbanKarnatakaIndia"
+  },
+  {
+   "Fields": "Mobile Number",
+   "PreCondition": "Reqired Mobile No only numeric 10 digits",
+   "Sample Data": 8880008843
+  },
+  {
+   "Fields": "Alternate Mobile Number",
+   "PreCondition": "Optional, Valid Alternative Mobile No only numeric 10 digits",
+   "Sample Data": 9999999999
+  },
+  {
+   "Fields": "Landline Number",
+   "PreCondition": "Optional, Valid Landline No only numeric",
+   "Sample Data": 80256123
+  },
+  {
+   "Fields": "Email ID",
+   "PreCondition": "Required Email ID with proper format,  i.e. abc@xyz.com",
+   "Sample Data": "sudarshana.hs@esyasoft.com"
+  },
+  {
+   "Fields": "Alternate Email ID",
+   "PreCondition": "Optional, Valid Alternate Email ID with proper format, i.e. abc@xyz.com",
+   "Sample Data": "esyasoft@esyasoft.com"
+  },
+  {
+   "Fields": "Consumer Priority",
+   "PreCondition": "Required Consumer Priority : High / Medium / Low",
+   "Sample Data": "High/Medium/Low"
+  },
+  {
+   "Fields": "Installation Adress Line 1",
+   "PreCondition": "",
+   "Sample Data": "#31"
+  },
+  {
+   "Fields": "Installation Address Line 2",
+   "PreCondition": "",
+   "Sample Data": "3rd Floor1"
+  },
+  {
+   "Fields": "Installation Landmark",
+   "PreCondition": "",
+   "Sample Data": "Kormangala1"
+  },
+  {
+   "Fields": "Installation PostCode",
+   "PreCondition": "",
+   "Sample Data": 560051
+  },
+  {
+   "Fields": "Installation Town Village",
+   "PreCondition": "",
+   "Sample Data": "bengaluru1"
+  },
+  {
+   "Fields": "Installation District",
+   "PreCondition": "",
+   "Sample Data": "Bengaluru Urban1"
+  },
+  {
+   "Fields": "Installation State Region",
+   "PreCondition": "",
+   "Sample Data": "Karnataka1"
+  },
+  {
+   "Fields": "Installation Country",
+   "PreCondition": "",
+   "Sample Data": "India1"
+  },
+  {
+   "Fields": "Installation Address",
+   "PreCondition": "",
+   "Sample Data": "#313rd Floor1Kormangala1560051bengaluru1Bengaluru Urban1Karnataka1India1"
+  },
+  {
+   "Fields": "Lattitude",
+   "PreCondition": "",
+   "Sample Data": 12.925463
+  },
+  {
+   "Fields": "Longitude",
+   "PreCondition": "",
+   "Sample Data": 77.632357
+  },
+  {
+   "Fields": "Office Code",
+   "PreCondition": "Required as per Office Configuration",
+   "Sample Data": "OFI"
+  },
+  {
+   "Fields": "Office Name",
+   "PreCondition": "Required as per Office Configuration",
+   "Sample Data": "Office1"
+  },
+  {
+   "Fields": "Area Type",
+   "PreCondition": "Required Area Type - Urban / Rural",
+   "Sample Data": "Urban/Rural"
+  },
+  {
+   "Fields": "Sub-Station/PRS Code",
+   "PreCondition": "",
+   "Sample Data": "PRSC"
+  },
+  {
+   "Fields": "Sub-Station/PRS Name",
+   "PreCondition": "",
+   "Sample Data": "PRS name1"
+  },
+  {
+   "Fields": "Feeder/Gas Main Code",
+   "PreCondition": "",
+   "Sample Data": "MAINC"
+  },
+  {
+   "Fields": "Feeder/Gas Main Name",
+   "PreCondition": "",
+   "Sample Data": "Gas Main1"
+  },
+  {
+   "Fields": "DT/Regulator Code",
+   "PreCondition": "",
+   "Sample Data": "RegC"
+  },
+  {
+   "Fields": "DT/Regulator Name",
+   "PreCondition": "",
+   "Sample Data": "Regulator1"
+  },
+  {
+   "Fields": "Connection Type",
+   "PreCondition": "Required Connection/Supply Type :HP/LP",
+   "Sample Data": "HP/LP"
+  },
+  {
+   "Fields": "Voltage Level",
+   "PreCondition": "",
+   "Sample Data": "0.4KV"
+  },
+  {
+   "Fields": "Tariff Code",
+   "PreCondition": "Required as per Tariff Category",
+   "Sample Data": "GAS-DOM"
+  },
+  {
+   "Fields": "Category",
+   "PreCondition": "Required Category : Domestic/ Commecial/Industrial/Govt/Pulic Services",
+   "Sample Data": "DOM/COM/IND/GOV/PUS"
+  },
+  {
+   "Fields": "Classification",
+   "PreCondition": "",
+   "Sample Data": "Domestic"
+  },
+  {
+   "Fields": "Payment Type",
+   "PreCondition": "Optional, Valid Payment Type : Prepaid/Postpaid",
+   "Sample Data": "PREPAID/POSTPAID"
+  },
+  {
+   "Fields": "Net Meter",
+   "PreCondition": "Optional, Valid Net Meter :YES / NO",
+   "Sample Data": "NO"
+  },
+  {
+   "Fields": "Connection Status",
+   "PreCondition": "Optional, Valid Connection Status : CD/TD/PD",
+   "Sample Data": "CD/PD/TD"
+  },
+  {
+   "Fields": "Sanctioned Load",
+   "PreCondition": "",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "Connected Load",
+   "PreCondition": "",
+   "Sample Data": 1.5
+  },
+  {
+   "Fields": "Contract Demand",
+   "PreCondition": "",
+   "Sample Data": 2
+  },
+  {
+   "Fields": "Load Type",
+   "PreCondition": "Required Load Type : SCM/BTU",
+   "Sample Data": "For GAS: SCM/CDM/BAR/HP"
+  },
+  {
+   "Fields": "Phase",
+   "PreCondition": "",
+   "Sample Data": "PH1"
+  },
+  {
+   "Fields": "MSN",
+   "PreCondition": "Required MSN is not blank",
+   "Sample Data": "G101"
+  },
+  {
+   "Fields": "Meter Make",
+   "PreCondition": "Required Meter Make is not blank",
+   "Sample Data": "Itron"
+  },
+  {
+   "Fields": "Meter CT Ratio",
+   "PreCondition": "Required Meter CT Ratio is not blank and numeric with 2 decimal",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "Meter PT Ratio",
+   "PreCondition": "Required Meter PT Ratio is not blank and numeric with 2 decimal",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "MF",
+   "PreCondition": "Required MF is not blank and numeric with 2 decimal",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "Display Digit",
+   "PreCondition": "Required Display Digit is not blank and either 9999999 ",
+   "Sample Data": 9999999
+  },
+  {
+   "Fields": "Communication Type",
+   "PreCondition": "Required Communication Type : GPRS/RF/AMR/Manual",
+   "Sample Data": "GPRS/RF/NbIoT/LoRA/Manual/AMR"
+  },
+  {
+   "Fields": "Meter Location",
+   "PreCondition": "Optional, Valid Meter Location : Inside/Outside",
+   "Sample Data": "IN/OUT"
+  },
+  {
+   "Fields": "Connected CT Ratio",
+   "PreCondition": "Required Connected CT Ratio is not blank and numeric with 2 decimal",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "Connected PT Ratio",
+   "PreCondition": "Required Connected PT Ratio is not blank and numeric with 2 decimal",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "Connected To",
+   "PreCondition": "Optional, Valid Connected To -  RYB / LPP",
+   "Sample Data": "LPP/RYB"
+  },
+  {
+   "Fields": "Service Start Date",
+   "PreCondition": "Required Service Start Date is not blank with date format 13-Dec-24",
+   "Sample Data": "2024-12-13 00:00:00"
+  },
+  {
+   "Fields": "Bill Day",
+   "PreCondition": "Optionak, Valid  Bill Day is numeric",
+   "Sample Data": 1
+  },
+  {
+   "Fields": "Bill Cycle",
+   "PreCondition": "Required Bill Cycle : Monthly/Bi-Monthly",
+   "Sample Data": "Monthly/Bi-Monthly"
+  },
+  {
+   "Fields": "Processing Group",
+   "PreCondition": "Required Processing Group : PC1/PC2/PC3",
+   "Sample Data": "PC1/PC2/PC3"
+  },
+  {
+   "Fields": "Meter Install Date",
+   "PreCondition": "Required Meter Install Date is not blank with date format 13-Dec-24",
+   "Sample Data": "2024-12-13 00:00:00"
+  },
+  {
+   "Fields": "Guardian Name",
+   "PreCondition": "",
+   "Sample Data": "Esyasoft"
+  },
+  {
+   "Fields": "Meter Initial Reading",
+   "PreCondition": "",
+   "Sample Data": "10"
+  }
+ ]
+}</value>
+  </data>
+  <data name="LedgerPrerequisite" xml:space="preserve">
+    <value>{
+  "LedgerPrerequisite": [
+    {
+      "Fields": "Ledgersyscode",
+      "PreCondition": "Ledger Sys Code is not blank",
+      "Sample Data": "Revenue"
+    },
+    {
+      "Fields": "Ledgershortdesc",
+      "PreCondition": "Ledger Short Description is not blank",
+      "Sample Data": "Revenue"
+    },
+    {
+      "Fields": "Ledgerlongdesc",
+      "PreCondition": "Ledger Long Description is not blank",
+      "Sample Data": "Revenue"
+    },
+    {
+      "Fields": "Ledgerparentid",
+      "PreCondition": "Ledgerparentid is numeric",
+      "Sample Data": 10
+    },
+    {
+      "Fields": "Isgeneralledger",
+      "PreCondition": "Required and Boolean value",
+      "Sample Data": true
+    }
+  ]
+}</value>
+  </data>
+  <data name="BulkCollectionPrerequisite" xml:space="preserve">
+    <value>{
+  "BulkCollectionPrerequisite": [
+    {
+      "Fields": "Consumer Id",
+      "PreCondition": "Consumer Id not blank",
+      "Sample Data": 100001
+    },
+ {
+   "Fields": "Bill No",
+      "PreCondition": "Bill No not blank",
+      "Sample Data": 123
+ },
+ {
+   "Fields": "Bill Date",
+      "PreCondition": "Bill Date not blank and in valid format i.e, DD-MMM-YYYY(01-Jan-2024), Date is between 1-31.",
+      "Sample Data": "01-01-2024"
+ },
+    {
+      "Fields": "Payment Date Time",
+      "PreCondition": "Payment Date Time is not blank and in valid format i.e, DD-MMM-YYYY hh:mm(15-Jan-2024 08:51), Date is between 1-31.",
+      "Sample Data": "15-01-2024  08:51:00"
+    },
+    {
+      "Fields": "Payment Mode",
+      "PreCondition": "Payment Mode not blank i.e, Cash/Cheque/Card/Wallet",
+      "Sample Data": "Cheque"
+    },
+    {
+      "Fields": "Receipt No.",
+      "PreCondition": "Receipt No not blank",
+      "Sample Data": 293949
+    },
+    {
+      "Fields": "Payable Amount",
+      "PreCondition": "Numeric value with 2 decimal",
+      "Sample Data": 270.00
+    },
+ {
+      "Fields": "Paid Amount",
+      "PreCondition": "Numeric value with 2 decimal",
+      "Sample Data": 270.00
+    },
+    {
+      "Fields": "Transaction No.",
+      "PreCondition": "Required Transaction No if mode is Card/Wallet",
+      "Sample Data": 111111
+    },
+ {
+      "Fields": "Transaction Date Time",
+      "PreCondition": "Required Transaction Date Time if mode is Card/Wallet. Valid DateTime format i.e, DD-MMM-YYYY hh:mm(15-Jan-2024 08:51), Date is between 1-31.",
+      "Sample Data": "15-01-2024  08:51:00"
+    },
+ {
+      "Fields": "Cheque No.",
+      "PreCondition": "Required Cheque No if mode is cheque",
+      "Sample Data": 123456
+    },
+ {
+      "Fields": "Cheque Date Time",
+      "PreCondition": "Required Cheque Date if mode is cheque. Valid DateTime format i.e, DD-MMM-YYYY hh:mm(15-Jan-2024 08:51), Date is between 1-31.",
+      "Sample Data": "15-01-2024"
+    },
+    {
+      "Fields": "IFSC Code",
+      "PreCondition": "Required IFSC Code if mode is cheque",
+      "Sample Data": "SBI001"
+    },
+    {
+      "Fields": "Gateway",
+      "PreCondition": "",
+      "Sample Data": ""
+    },
+ {
+      "Fields": "Division Code",
+      "PreCondition": "Required Division Code",
+      "Sample Data": "DIV1C1"
+    },
+ {
+      "Fields": "SubDivision Code",
+      "PreCondition": "Required SubDivision Code",
+      "Sample Data": "SDO1C1D1"
+    },
+ {
+      "Fields": "Processing Group",
+      "PreCondition": "Required Processing Group",
+      "Sample Data": "PC1"
+    }
+  ]
+}</value>
+  </data>
+  <data name="GasMeterReadingPrerequisite" xml:space="preserve">
+    <value>{
+  "GasMeterReadingPrerequisite": [
+    {
+      "Fields": "MDMId",
+      "PreCondition": "MDMId is blank and Numeric. ",
+      "Sample Data": "31423000003"
+    },
+    {
+      "Fields": "MSN",
+      "PreCondition": "MSN is not blank and AlphaNumeric. ",
+      "Sample Data": "FIOR031423000003"
+    },
+    {
+      "Fields": "RTC",
+      "PreCondition": "Datetime is not blank and in valid format i.e, YYYY-MM-DD hh:mm(2024-09-01T00:00:00), Date is between 1-31.",
+      "Sample Data": "2024-09-01T00:00:00"
+    },
+    {
+      "Fields": "MonthYear",
+      "PreCondition": "MonthYear is not blank",
+      "Sample Data": 11
+    },
+    {
+      "Fields": "TotalVB",
+      "PreCondition": "TotalVB value is not blank and only Numeric.",
+      "Sample Data": 200
+    },
+    {
+      "Fields": "ConsumerNo",
+      "PreCondition": "ConsumerNo value is not blank and AlphaNumeric.",
+      "Sample Data": 400011
+    },
+    {
+      "Fields": "ReadingObservation",
+      "PreCondition": "ReadingObservation value is blank.",
+      "Sample Data": "ZERO_CONSUMPTION"
+    }
+  ]
+}</value>
+  </data>
+  <data name="PaymentAlreadyProcessed" xml:space="preserve">
+    <value>Payment is already processed for this month.</value>
+  </data>
+  <data name="RetrieveSuccess" xml:space="preserve">
+    <value>Data retrieved successfully.</value>
+  </data>
+  <data name="BillAlreadyCancel" xml:space="preserve">
+    <value>Bill is already cancelled.</value>
+  </data>
+  <data name="BillDtlNotFound" xml:space="preserve">
+    <value>Bill details not found.</value>
+  </data>
+  <data name="BillNotValidated" xml:space="preserve">
+    <value>Bill is not validated.</value>
+  </data>
+  <data name="CancelReceiptsAfterNumber" xml:space="preserve">
+    <value>Please cancel all receipts and/or bill payments made after Receipt No:  {0}</value>
+  </data>
+  <data name="CancelSucess" xml:space="preserve">
+    <value>Cancellation successful.</value>
+  </data>
+  <data name="FileUpload" xml:space="preserve">
+    <value>File uploaded successfully.</value>
+  </data>
+  <data name="InvalidPage" xml:space="preserve">
+    <value>Invalid Page</value>
+  </data>
+  <data name="PaymentAlreadyCancelled" xml:space="preserve">
+    <value>Payment is already cancelled.</value>
+  </data>
+  <data name="PaymentDtlNotFound" xml:space="preserve">
+    <value>Payment details not found.</value>
+  </data>
+  <data name="SaveSuccess" xml:space="preserve">
+    <value>Saved successfully.</value>
+  </data>
+  <data name="ActiveBillNotFound" xml:space="preserve">
+    <value>Active bill not found.</value>
+  </data>
+  <data name="AllBillCancel" xml:space="preserve">
+    <value>All bills cancelled successfully.</value>
+  </data>
+  <data name="CancelPaymentCollections" xml:space="preserve">
+    <value>Please cancel the payment collections.</value>
+  </data>
+  <data name="DeleteChildFirstMsg" xml:space="preserve">
+    <value>Kindly delete the child {0} first.</value>
+  </data>
+  <data name="Exist" xml:space="preserve">
+    <value>{0} is exist.</value>
+  </data>
+  <data name="FailResetPassword" xml:space="preserve">
+    <value>Failed to reset password.</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>Record(s) not found.</value>
+  </data>
+  <data name="NotFoundFormat" xml:space="preserve">
+    <value>{0} not found.</value>
+  </data>
+  <data name="PassworddResetSuccess" xml:space="preserve">
+    <value>Password reset successfully.</value>
+  </data>
+  <data name="RebateMapWith" xml:space="preserve">
+    <value>Rebate is mapped with {0}.</value>
+  </data>
+  <data name="ApprovalProcessMsgFormat" xml:space="preserve">
+    <value>{0} approval process completed successfully.</value>
+  </data>
+  <data name="ValidateProcessMsgFormat" xml:space="preserve">
+    <value>{0} validation process completed successfully.</value>
+  </data>
+  <data name="GenerateBillSuccess" xml:space="preserve">
+    <value>Bill generated Successfully.</value>
+  </data>
+  <data name="SearchSuccess" xml:space="preserve">
+    <value>Search completed successfully.</value>
+  </data>
+  <data name="FileSizeExceedsLimit" xml:space="preserve">
+    <value>File size exceeds 500MB limit.</value>
+  </data>
+  <data name="CsvFileRequired" xml:space="preserve">
+    <value>CSV file is required.</value>
+  </data>
+  <data name="FileMissing" xml:space="preserve">
+    <value>File not found.</value>
+  </data>
+  <data name="FileEmpty" xml:space="preserve">
+    <value>{0} file is empty.</value>
+  </data>
+  <data name="CorruptedData" xml:space="preserve">
+    <value>No valid data after deserialization</value>
+  </data>
+  <data name="PaymentProcessSuccess" xml:space="preserve">
+    <value>Payment processed successfully.</value>
+  </data>
+  <data name="ExportConsumerHeader" xml:space="preserve">
+    <value>{
+ "ConsumerNo": "Consumer No.",
+ "Meterid": "Meter No.",
+ "Fullname": "Consumer Name",
+ "Phoneno": "Consumer Mobile No.",
+ "Email": "Consumer Email",
+ "FullAddress": "Consumer Address",
+ "Billinggroupshortdesc": "Processing Group",
+ "Billingcycleshortdesc": "Billing Cycle"
+}</value>
+  </data>
+  <data name="ContentTypeExcel" xml:space="preserve">
+    <value>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</value>
+  </data>
+  <data name="ContentTypeCsv" xml:space="preserve">
+    <value>text/csv</value>
+  </data>
+  <data name="ExtensionExcel" xml:space="preserve">
+    <value>.xlsx</value>
+  </data>
+  <data name="ExtensionCsv" xml:space="preserve">
+    <value>.csv</value>
+  </data>
+  <data name="Consumer" xml:space="preserve">
+    <value>Consumer</value>
+  </data>
+  <data name="ExportTariffHeader" xml:space="preserve">
+    <value>{
+ "Tariffcategorysyscode": "Tariff Code",
+ "Tariffcategoryshortdesc": "Name",
+ "Tariffcategorylongdesc": "Description",
+ "Supplytypelongdesc": "Supply Type",
+ "Supplytypesyscode": "Supply Type",
+ "Startdate": "Start Date",
+ "Enddate": "End Date",
+ "PrepaidPostpaidDesc": "Connection Type",
+ "CategoryDesc": "Category"
+}</value>
+  </data>
+  <data name="InvalidExport" xml:space="preserve">
+    <value>Invalid export type.</value>
+  </data>
+  <data name="ReportAreaWisePayment" xml:space="preserve">
+    <value>Area Wise Payment Report</value>
+  </data>
+  <data name="ExportAreaWisePaymentHeader" xml:space="preserve">
+    <value>{
+ "Division": "Division",
+ "Subdivision": "Sub Division",
+ "TotalConsumers": "Total No. of Consumers",
+ "TotalConsumersBilled": "Total No. of Consumers Billed",
+ "TotalAmountBilled": "Total Amount Billed",
+ "TotalConsumersPaid": "Total No. of Consumers Paid",
+ "TotalAmountReceived": "Total Amount Received"
+}</value>
+  </data>
+  <data name="MtrAlreadyAssign" xml:space="preserve">
+    <value>Meter already assigned.</value>
+  </data>
+  <data name="FileHeaderMismatch" xml:space="preserve">
+    <value>File Header Mismatch</value>
+  </data>
+  <data name="ReportConsumerWisePayment" xml:space="preserve">
+    <value>Consumer Wise Payment Report</value>
+  </data>
+  <data name="ExportConsumerWisePaymentHeader" xml:space="preserve">
+    <value>{
+ "Division": "Division",
+ "Subdivision": "Sub Division",
+ "ConsumerNo": "Consumer No",
+ "PaymentDate": "Payment Date",
+ "ModeOfPayment": "Mode of Payment",
+ "Consumername": "Consumer Name",
+ "Tariffcode": "Tariff Code",
+ "PaymentReceiptNumber": "Payment Reciept Number",
+ "Totalamountbilled": "Total Amount Billed",
+ "Totalamountreceived": "Total Amount Received"
+}</value>
+  </data>
+  <data name="ExportBillCancellationSummaryReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "Division",
+ "Subdivision": "Sub Division",
+ "TariffCategoryDesc": "Tariff Code",
+ "TotalBillCancelled": "Total Bill Cancelled"
+}</value>
+  </data>
+  <data name="ReportBillCancelDetailHeader" xml:space="preserve">
+    <value>{
+ "ConsumerNo": "Consumer No",
+ "ConsumerName": "Consumer Name",
+ "Address": "Address",
+ "TariffCategoryDesc": "Tariff Code",
+ "MeterId": "Meter No",
+ "BillMonth": "Bill Month",
+ "FinalReading": "Final Reading",
+ "UnitConsumed": "Consumption",
+ "BillAmount": "Bill Amount",
+ "Status": "Status",
+ "CancelReason": "Cancel Reason"
+}</value>
+  </data>
+  <data name="ReportBillCancellationDetail" xml:space="preserve">
+    <value>Bill Cancellation Detail Report</value>
+  </data>
+  <data name="ReportBillCancellationSummary" xml:space="preserve">
+    <value>Bill Cancel Summary Report</value>
+  </data>
+  <data name="ValidateMsgFormat" xml:space="preserve">
+    <value>{0} validated successfully.</value>
+  </data>
+  <data name="MeterNoExists" xml:space="preserve">
+    <value>Meter No Already Exists</value>
+  </data>
+  <data name="MsgInvalidRecordFound" xml:space="preserve">
+    <value>Some records are invalid. Kindly rectify these and try again.</value>
+  </data>
+  <data name="ConsumerStatusSummaryExportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "DivName",
+ "Subdivision": "SubDivName",
+ "TariffCategory": "Tariff Code",
+ "ActiveConsumer": "Active  Consumers",  "TemporaryDisconnected": "Temporary Disconnected",
+ "PermanentDisconnected": "Permanent Disconnected",    "TotalConsumer": "Total Consumer Count"
+}</value>
+  </data>
+  <data name="ReportConsumerStatusSummary" xml:space="preserve">
+    <value>Consumer Status Summary Report</value>
+  </data>
+  <data name="ReportConsumerStatusDetail" xml:space="preserve">
+    <value>Consumer Status Detail Report</value>
+  </data>
+  <data name="ConsumerStatusDetailReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "DivName",
+ "Subdivision": "SubDivName",
+ "TariffCategory": "Tariff Code",
+ "ConsumerNo": "Consumers Number",                                   "Name": "Name",
+ "ConsumerStatus": "Status"
+}</value>
+  </data>
+  <data name="MeterStatusDetailReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "DivName",
+ "Subdivision": "SubDivName",
+ "TariffCategory": "Tariff Code",
+ "ConsumerNo": "Consumer Number",                                                               "ConsumerName": "Consumer Name",
+"MeterId": "Meter Number",                                                                             "MeterStatus": "Meter Status"
+}</value>
+  </data>
+  <data name="MeterStatusSummaryReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "DivName",
+ "Subdivision": "SubDivName",
+ "TariffCategory": "Tariff Code",
+ "ActiveMeter": "Active  Meter",                                                               "DefaultyMeter": "Defaulty Meter",
+ "TotalMeter": "Total Meter"
+}</value>
+  </data>
+  <data name="ReportMeterStatusDetail" xml:space="preserve">
+    <value>Meter Status Detail Report</value>
+  </data>
+  <data name="ReportMeterStausSummary" xml:space="preserve">
+    <value>Meter Status Summary Report</value>
+  </data>
+  <data name="BillingStatusReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "Division",
+ "Subdivision": "Sub Division",
+ "TariffCategory": "Tariff Code",
+ "ActualNumberOfBill": "Actual_No. of Bills",        "ActualUnitBilled": "Actual_Unit Consumption", "ActualAmountBilled": "Actual_Amount",                                "AverageNumberOfBill": "Average_No. of Bills",        "AverageUnitBilled": "Average_Unit Consumption", "AverageAmountBilled": "Average_Amount",          "TotalNumberOfBill": "Totall_No. of Bills",        "TotalUnitBilled": "Total_Unit Consumption", "TotalAmountBilled": "Total_Amount"
+}</value>
+  </data>
+  <data name="ReportBillingStatus" xml:space="preserve">
+    <value>Billing Status Report</value>
+  </data>
+  <data name="InvalidMeterReading" xml:space="preserve">
+    <value>Invalid meter reading.</value>
+  </data>
+  <data name="MeterReadingStatusSummaryReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "DivName",
+ "Subdivision": "SubDivName",
+ "TariffCategory": "Tariff Code",
+ "TotalActiveMeter": "Total Active  Meter",                               
+ "TotalMeterReadingReceived": "Total Meters Reading Received",
+ "TotalMeterReadingNotReceived": "Total Meters Reading Not Received",                       
+ "TotalPercentageReceived": "Percentage Of Total Received"
+}</value>
+  </data>
+  <data name="ReportMeterReadingSummary" xml:space="preserve">
+    <value>Meter Reading Count Status</value>
+  </data>
+  <data name="PublishSuccess" xml:space="preserve">
+    <value>Published successfully</value>
+  </data>
+  <data name="MeterReadingDetailedReportHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "Month": "Month",
+ "Division": "DivName",
+ "Subdivision": "SubDivName",
+ "TariffCategory": "Tariff Code",
+ "MeterId": "Meter No",
+ "MeterMake": "Meter Manufacturer",
+ "MeterType": "Meter Type",
+ "MeterReadingDate": "Meter Reading Date",                                                        "MeterCurrentReading": "Current Meter Reading",
+ "MeterStatus": "Meter Status" 
+}</value>
+  </data>
+  <data name="ReportMeterReadingDetail" xml:space="preserve">
+    <value>Meter Reading Detailed Report</value>
+  </data>
+  <data name="PaymentCancelled" xml:space="preserve">
+    <value>Payment cancelled successfully</value>
+  </data>
+  <data name="PaymentDetailedReportHeader" xml:space="preserve">
+    <value>{
+ "PaymentReceiptNo": "Receipt Number",
+ "Paymentcollectiondate": "Payment Date",
+ "Payableamount": "Payable Amount",
+ "Paidamount": "Paid Amount",
+ "Dueamount": "Due Amount",
+ "Paymentmode": "Mode",
+ "Paymentcollectionstatus": "Payment Status"
+}</value>
+  </data>
+  <data name="ReportPaymentHistoryDetail" xml:space="preserve">
+    <value>Payment Detailed Report</value>
+  </data>
+  <data name="BillingProcessingCycleMappingReportHeader" xml:space="preserve">
+    <value>{                                                                                                                              
+ "Year": "Year",                                                                                                               
+ "Month": "Month",
+ "Division": "Division",
+ "Subdivision": "Subdivision",
+ "BillingGroupId": "Bill Group Id",
+ "Billinggroupshortdesc": "Bill Group Name",
+ "ProcessName": "Process Name",
+ "StartDay": "Start Day of Month",                        
+ "CuttoffDay": "Cutt of Day",
+ "TotalConsumerCount": "No. of Consumers"
+}</value>
+  </data>
+  <data name="ReportBillingProcessingCyclemapping" xml:space="preserve">
+    <value>Billing Cycle Mapping Report</value>
+  </data>
+  <data name="ReportPaymentCancellationSummary" xml:space="preserve">
+    <value>Payment Cancellation Summary</value>
+  </data>
+  <data name="ExportPaymentCancellationSummaryHeader" xml:space="preserve">
+    <value>{
+ "BillMonth": "Month",
+ "BillYear": "Year",
+ "Division": "Division",
+ "Subdivision": "Sub Division",
+ "Tariff": "Tariff",
+ "BillCancelledCount": "Bill Cancelled Count"
+}</value>
+  </data>
+  <data name="ReportPaymentCancellationDetail" xml:space="preserve">
+    <value>Payment Cancellation Detail</value>
+  </data>
+  <data name="ExportPaymentCancellationDetailHeader" xml:space="preserve">
+    <value>{
+ "ConsumerNo": "Consumer Number",
+ "FullName": "Consumer Name",
+ "PaymentReceiptNo": "Payment Receipt Number",
+ "PaymentCollectionDate": "Payment Collection Date",
+ "BillAmount": "Bill Amount",
+ "PaymentMode": "Payment Mode",
+ "PaidAmount": "Paid Amount",
+ "PaymentCancellationDate": "Payment Cancellation Date",
+ "CancelReason": "Reason of Cancellation"
+}</value>
+  </data>
+  <data name="PaymentFromDate" xml:space="preserve">
+    <value>Payment From Date</value>
+  </data>
+  <data name="PaymentToDate" xml:space="preserve">
+    <value>Payment To Date</value>
+  </data>
+  <data name="PaymentMonth" xml:space="preserve">
+    <value>Payment Month</value>
+  </data>
+  <data name="PaymentYear" xml:space="preserve">
+    <value>Payment Year</value>
+  </data>
+  <data name="Division" xml:space="preserve">
+    <value>Division</value>
+  </data>
+  <data name="SubDivision" xml:space="preserve">
+    <value>Sub Division</value>
+  </data>
+  <data name="Tariff" xml:space="preserve">
+    <value>Tariff</value>
+  </data>
+  <data name="BillMonth" xml:space="preserve">
+    <value>Bill Month</value>
+  </data>
+  <data name="BillYear" xml:space="preserve">
+    <value>Bill Year</value>
+  </data>
+  <data name="ReportPaymentCancellationDetailTitle" xml:space="preserve">
+    <value>Payment Cancellation Detailed Report</value>
+  </data>
+  <data name="FileNotExist" xml:space="preserve">
+    <value>File does not exist.</value>
+  </data>
+  <data name="Rebate" xml:space="preserve">
+    <value>Rebate</value>
+  </data>
+  <data name="RebateSlab" xml:space="preserve">
+    <value>Rebate slab</value>
+  </data>
+  <data name="FieldRequired" xml:space="preserve">
+    <value>{0} is required.</value>
+  </data>
+  <data name="ServiceStartDate" xml:space="preserve">
+    <value>Service Start Date</value>
+  </data>
+  <data name="MeterInstallDate" xml:space="preserve">
+    <value>Meter Install Date</value>
+  </data>
+  <data name="FutureDate" xml:space="preserve">
+    <value>{0} cannot be a future date</value>
+  </data>
+  <data name="GreaterThan" xml:space="preserve">
+    <value>{0} cannot be greater than {1}</value>
+  </data>
+  <data name="MtrReadingMonthExist" xml:space="preserve">
+    <value>Meter Reading for this month is already exists.</value>
+  </data>
+  <data name="SavedSuccessFormat" xml:space="preserve">
+    <value>{0} saved successfully.</value>
+  </data>
+  <data name="TariffCategory" xml:space="preserve">
+    <value>Tariff Code</value>
+  </data>
+  <data name="ExportMeterHeader" xml:space="preserve">
+    <value>{
+ "Meterid": "MSN",
+ "Meterinstallationdate": "Meter Installation Date",
+ "Accuracyclass": "Accuracy Class",
+ "Displaydigit": "Display Digit",
+ "ProtocolDesc": "Protocol Desc",
+ "Volumeval": "Volume(CDM)",
+ "Qminval": "QMin(SCM)",
+ "Qtval": "Qt(SCM)",
+ "Qmaxval": "QMax(SCM)",
+ "Pmaxval": "PMax(Bar)",
+ "CommunicationtypeDesc": "Communication Type",
+ "StatusDesc": "Status"
+}</value>
+  </data>
+  <data name="Meter" xml:space="preserve">
+    <value>Meter</value>
+  </data>
+  <data name="GenerateBillFailure" xml:space="preserve">
+    <value>Bill generation Failed.</value>
+  </data>
+  <data name="DuplicateData" xml:space="preserve">
+    <value>Record already exists.</value>
+  </data>
+  <data name="FileInvalidRow" xml:space="preserve">
+    <value>Invalid row - {0}</value>
+  </data>
+  <data name="LocationPrerequisite" xml:space="preserve">
+    <value>{
+ "LocationPrerequisite": [
+  {
+   "Fields": "Street Name",
+   "PreCondition": "Street Name is not blank and AlphaNumeric. ",
+   "Sample Data": "27 MƏHƏLLƏ"
+  },
+  {
+   "Fields": "Street Code",
+   "PreCondition": "Street Code is not blank Numeric.",
+   "Sample Data": "001"
+  },
+  {
+   "Fields": "City Name",
+   "PreCondition": "City Name is not blank and Alphabetic. ",
+   "Sample Data": "Abşeron"
+  },
+  {
+   "Fields": "City Code",
+   "PreCondition": "City Code is not blank Numeric.",
+   "Sample Data": "14"
+  },
+  {
+   "Fields": "State Name",
+   "PreCondition": "State Name is not blank and Alphabetic. ",
+   "Sample Data": "Sumqayıt Qİİ"
+  },
+  {
+   "Fields": "State Code",
+   "PreCondition": "State Code is not blank Numeric.",
+   "Sample Data": "01"
+  },
+  {
+   "Fields": "Country Name",
+   "PreCondition": "Country Name is not blank and Alphabetic. ",
+   "Sample Data": "Azerbaijan"
+  },
+  {
+   "Fields": "Country Code",
+   "PreCondition": "Country Code is not blank Numeric.",
+   "Sample Data": "994"
+  }
+ ]
+}</value>
+  </data>
+  <data name="ReportSlabwiseConsumption" xml:space="preserve">
+    <value>Slab wise Consumption Summary</value>
+  </data>
+  <data name="SlabwiseConsumptionSummaryHeader" xml:space="preserve">
+    <value>{
+ "Year": "From Year",
+ "FromMonthText": "From Month",
+ "ToYear": "To Year",
+ "ToMonthText": "To Month",
+ "OfficeName": "Organization",
+ "TariffCategory": "Tariff Category",
+ "SlabName": "Slab",                                                               
+"Slab1_NoOfBill": "No. of Bills",
+ "Slab1_UnitBilled": "Unit Consumption",                                
+"Slab1_Amount": "Amount",                                                  
+"Slab2_NoOfBill": "No. of Bills",
+ "Slab2_UnitBilled": "Unit Consumption",                                
+"Slab2_Amount": "Amount",                                                   
+"Slab3_NoOfBill": "No. of Bills",
+ "Slab3_UnitBilled": "Unit Consumption",                                
+"Slab3_Amount": "Amount",                                                   
+"TotalBills": "Total No. of Bills",                                                
+"TotalUnits": "Total Units Consumed",                                     
+"TotalAmount": "Total Amount"
+}</value>
+  </data>
+  <data name="ReportSlabConsumptionDetailed" xml:space="preserve">
+    <value>Slab wise Consumption Detail</value>
+  </data>
+  <data name="SlabwiseConsumptionDetailHeader" xml:space="preserve">
+    <value>{
+ "Year": "Year",
+ "OfficeName": "Organization",
+ "TariffCategory": "Tariff Category",
+ "ConsumerNo": "Consumer No",
+ "ConsumerName": "Name",
+ "MeterNo": "Meter No",                                                          "TotalConsumption": "Units Consumed",                                "TotalAmount": "Total Payable Amount"
+}</value>
+  </data>
+  <data name="SlabWiseConsumptionSummaryNew" xml:space="preserve">
+    <value>{
+ "Year": "From Year",
+ "FromMonthText": "Month",
+ "OfficeName": "Organization",
+ "TariffCategory": "Tariff Category",
+ "SlabName": "Slab",                                                               
+"Slab1_NoOfBill": "No. of Bills",
+ "Slab1_UnitBilled": "Unit Consumption",                                
+"Slab1_Amount": "Amount",                                                  
+"Slab2_NoOfBill": "No. of Bills",
+ "Slab2_UnitBilled": "Unit Consumption",                                
+"Slab2_Amount": "Amount",                                                   
+"Slab3_NoOfBill": "No. of Bills",
+ "Slab3_UnitBilled": "Unit Consumption",                                
+"Slab3_Amount": "Amount",                                                   
+"TotalBills": "Total No. of Bills",                                                
+"TotalUnits": "Total Units Consumed",                                     
+"TotalAmount": "Total Amount"
+}</value>
+  </data>
+  <data name="AdvancePaymentPostingSuccess" xml:space="preserve">
+    <value>Advance Payment Posting Success</value>
+  </data>
+  <data name="AdvancePaymentPostingFailure" xml:space="preserve">
+    <value>Advance Payment Posting Failure</value>
+  </data>
+  <data name="DuplicateIFSCCode" xml:space="preserve">
+    <value>Duplicate IFSC Code</value>
+  </data>
+  <data name="DuplicateBankSysCode" xml:space="preserve">
+    <value>Duplicate Bank SysCode</value>
+  </data>
+  <data name="StateNotFound" xml:space="preserve">
+    <value>State Information Not Found</value>
+  </data>
+  <data name="CityNotFound" xml:space="preserve">
+    <value>City Name Not Found</value>
+  </data>
+  <data name="OverlappingDateTimeRangeExists" xml:space="preserve">
+    <value>Provided Date Time Range already exists or overlapping</value>
+  </data>
+  <data name="OverlappingDateRangeExists" xml:space="preserve">
+    <value>Provided Date Range already exists or Overlapping</value>
+  </data>
+  <data name="TODSysCodeAlreadyExists" xml:space="preserve">
+    <value>TOD SysCode already Exists</value>
+  </data>
+  <data name="TODShortDescAlreadyExists" xml:space="preserve">
+    <value>TOD Short Description Already Exists</value>
+  </data>
+  <data name="BankPrerequisite" xml:space="preserve">
+    <value>{
+    "BankPrerequisite": [
+        {
+            "Fields": "Code",
+            "PreCondition": "Code is not blank and AlphaNumeric. ",
+            "Sample Data": "BSYS001"
+        },
+        {
+            "Fields": "Bank Name",
+            "PreCondition": "Bank Name is not blank &amp; is GENUS.",
+            "Sample Data": "State Bank of India"
+        },
+        {
+            "Fields": "IFSC Code",
+            "PreCondition": "IFSC Code is not blank and AlphaNumeric. ",
+            "Sample Data": "PUNB0789100"
+        },
+        {
+            "Fields": "Branch Address",
+            "PreCondition": "Branch Address detail of the Bank",
+            "Sample Data": "Road 1, Block 2"
+        },
+        {
+            "Fields": "City Name",
+            "PreCondition": "City Name is not blank and Alphabetic. ",
+            "Sample Data": "Abşeron"
+        },
+        {
+            "Fields": "City Code",
+            "PreCondition": "City Code is not blank Numeric.",
+            "Sample Data": "14"
+        },
+        {
+            "Fields": "State Name",
+            "PreCondition": "State Name is not blank and Alphabetic. ",
+            "Sample Data": "Sumqayıt Qİİ"
+        },
+        {
+            "Fields": "State Code",
+            "PreCondition": "State Code is not blank Numeric.",
+            "Sample Data": "01"
+        }
+    ]
+}</value>
+  </data>
+  <data name="NoBillFound" xml:space="preserve">
+    <value>No bill references.</value>
+  </data>
+  <data name="NoArrearFound" xml:space="preserve">
+    <value>Arrear details not found.</value>
+  </data>
+  <data name="NoBillingFound" xml:space="preserve">
+    <value>Billing details not found.</value>
+  </data>
+  <data name="FinYearNotFound" xml:space="preserve">
+    <value>Financial year not found.</value>
+  </data>
+  <data name="NoPaymentFound" xml:space="preserve">
+    <value>Payment details not found.</value>
+  </data>
+  <data name="MeterReadingNotFound" xml:space="preserve">
+    <value>Meter reading not found.</value>
+  </data>
+  <data name="ConsumerNotFound" xml:space="preserve">
+    <value>Consumer details not found.</value>
+  </data>
+  <data name="DuplicateConnectionPurposeCode" xml:space="preserve">
+    <value>Connection Purpose Code already exists.</value>
+  </data>
+  <data name="DuplicateConnectionPurposeShortDescription" xml:space="preserve">
+    <value>Connection Purpose Short Description already exists.</value>
+  </data>
+  <data name="ConsumerNoSetupAlreadyExists" xml:space="preserve">
+    <value>Consumer No Setup Already Exists!!</value>
+  </data>
+  <data name="NetworkConfigurationPrerequisite" xml:space="preserve">
+    <value>{
+  "NetworkConfigurationPrerequisite": [
+    {
+      "Fields": "All Fields",
+      "PreCondition": "All the fields should not be blank.",
+      "Sample Data": ""
+    },
+    {
+      "Fields": "Network Hierarchy Parent Name",
+      "PreCondition": "Parent name should be exist before inserting record. We can not insert the child record before parent.",
+      "Sample Data": "HO"
+    },
+    {
+      "Fields": "Network Hierarchy Office Name",
+      "PreCondition": "Office name should exist in network hierarchy nomenclature",
+      "Sample Data": "HO"
+    }   
+   ]
+}</value>
+  </data>
+  <data name="ConsumerNoSetupNotFound" xml:space="preserve">
+    <value>Consumer No Setup Data Not Found</value>
+  </data>
+  <data name="ConsumerCreateSuccess" xml:space="preserve">
+    <value>New Consumer data created with Consumer No {0}</value>
+  </data>
+  <data name="CodeRequired" xml:space="preserve">
+    <value>Code Required</value>
+  </data>
+  <data name="NameRequired" xml:space="preserve">
+    <value>Name Required</value>
+  </data>
+  <data name="DuplicateCode" xml:space="preserve">
+    <value>Duplicate Code</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>Duplicate Name</value>
+  </data>
+  <data name="OfficeConfigurationPrerequisite" xml:space="preserve">
+    <value>{
+  "OfficeConfigurationPrerequisite": [
+    {
+      "Fields": "All Fields",
+      "PreCondition": "All the fields should not be blank.",
+      "Sample Data": ""
+    },
+    {
+      "Fields": "Admin Hierarchy Parent Name",
+      "PreCondition": "Parent name should be exist before inserting record. We can not insert the child record before parent.",
+      "Sample Data": "HO"
+    },
+    {
+      "Fields": "Admin Hierarchy Office Name",
+      "PreCondition": "Office name should exist in hierarchy nomenclature",
+      "Sample Data": "HO"
+    }   
+   ]
+}</value>
+  </data>
+  <data name="ChequeClearSuccess" xml:space="preserve">
+    <value>Cheque Clear Data Success</value>
+  </data>
+  <data name="ChequeClearFailed" xml:space="preserve">
+    <value>Cheque Clear Data Failed</value>
+  </data>
+  <data name="DeleteFailureDueToChildRecordsFormat" xml:space="preserve">
+    <value>Cannot delete {0} because it has associated {1} records.</value>
+  </data>
+  <data name="RequiredFieldMissingFormat" xml:space="preserve">
+    <value>Required Field Value Missing </value>
+  </data>
+  <data name="TariffComponentTODMappingExists" xml:space="preserve">
+    <value>Tariff Component wise TOD Mapping Already Exists</value>
+  </data>
+  <data name="ReportUnbilledDetail" xml:space="preserve">
+    <value>Unbilled Detailed Report</value>
+  </data>
+  <data name="ReportUnbilledDetailHeader" xml:space="preserve">
+    <value>{
+ "ConsumerNo": "Consumer Number",
+ "FullName": "Name",
+ "MeterSerialNumber": "Meter Number",
+ "MeterStatus": "Meter Status",
+ "CurrentMeterReading": "Current Meter Reading",
+ "CurrentMeterReadingDate": "Current Meter Reading Date",                  "LastMeterReadingDate": "Last Meter Reading Date",                                    "LastBillDate": "Last Bill Date",                                                                                           "Remarks": "Remarks"                                                                                                        }</value>
+  </data>
+  <data name="ReportUnbilledSummary" xml:space="preserve">
+    <value>Unbilled Summary Report</value>
+  </data>
+  <data name="ReportUnbilledSummaryHeader" xml:space="preserve">
+    <value>{
+ "BillMonth": "Month",
+ "BillYear": "Year",
+ "AdminHierarchy": "Office Name",
+ "ParentAdminHierarchy": "Parent Office",
+ "Tariff": "Tariff Category",
+ "UnbilledCount": "Unbilled Count"                                                                                   }</value>
+  </data>
+</root>

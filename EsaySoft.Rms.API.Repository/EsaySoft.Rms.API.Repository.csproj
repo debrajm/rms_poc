@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<Configurations>Debug;Release;Development;UAT</Configurations>
+		<NoWarn>$(NoWarn);CS8981;<NoWarn>$(NoWarn);CS8981</NoWarn>
+	</NoWarn>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.Localization.Abstractions" Version="9.0.4" />
+		<PackageReference Include="EFCore.BulkExtensions.PostgreSql" Version="8.0.4" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\EsaySoft.Rms.API.DataAccessLayer\EsaySoft.Rms.API.DataAccessLayer.csproj" />
+		<ProjectReference Include="..\EsaySoft.Rms.API.Utility\EsaySoft.Rms.API.Utilities.csproj" />
+	</ItemGroup>
+
+</Project>

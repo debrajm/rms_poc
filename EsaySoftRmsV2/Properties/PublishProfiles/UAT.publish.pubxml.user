@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\Debraj\Documents\Blue Tick IT Solutions\EsyasoftProject\EsaySoftRmsV2\EsaySoftRmsV2\bin\UAT\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2025-03-31T07:52:04.4015786Z;True|2025-03-31T13:10:38.5089707+05:30;True|2025-03-31T12:59:43.9689541+05:30;True|2025-03-31T12:45:23.0433308+05:30;True|2024-12-17T17:38:20.9368433+05:30;True|2024-12-16T10:22:27.1826888+05:30;True|2024-10-22T13:01:07.0112834+05:30;True|2024-10-18T13:28:01.6554892+05:30;True|2024-10-18T12:44:42.4183718+05:30;True|2024-10-18T12:06:00.3058279+05:30;True|2024-10-03T18:38:59.4314106+05:30;True|2024-09-30T15:21:42.9144321+05:30;True|2024-09-26T15:45:10.1271329+05:30;True|2024-09-13T14:09:53.3287445+05:30;True|2024-09-13T12:42:58.3683894+05:30;True|2024-09-10T11:33:13.1745954+05:30;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>
